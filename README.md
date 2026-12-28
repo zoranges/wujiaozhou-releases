@@ -6,6 +6,26 @@
 
 [版本说明](https://github.com/zoranges/wujiaozhou-releases/releases/tag/v0.6.2) · [SHA-256 校验文件](https://github.com/zoranges/wujiaozhou-releases/releases/download/v0.6.2/SHA256SUMS.txt)
 
+<p align="center">
+  <img src="media/v0.6.2/south-plaza.jpg" alt="五角州宣传概念图，三名队员集结在夕阳下的弧形主楼前" width="100%"><br>
+  <sub>《南广场集结》 · AI 生成的宣传概念图</sub>
+</p>
+
+## 0.6.2 实机画面
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="media/v0.6.2/meet-up.jpg" alt="双人联机实机截图，小雨中两名玩家在南广场见面，左上角显示 2 人在线" width="100%"><br><strong>南广场初见</strong></td>
+    <td width="50%" align="center"><img src="media/v0.6.2/rain-reunion.jpg" alt="双人联机实机截图，访客回到房主身边，两人在学生公寓外会合" width="100%"><br><strong>大雨中按 F7 集合</strong></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="media/v0.6.2/first-person.jpg" alt="单人自由模式实机截图，在常州大学主楼前查看 AK-47 的木质护手和机匣" width="100%"><br><strong>第一人称 · 检视 AK-47</strong></td>
+    <td width="50%" align="center"><img src="media/v0.6.2/third-person.jpg" alt="单人自由模式实机截图，玩家手持 M24 站在湖边道路上" width="100%"><br><strong>第三人称 · M24</strong></td>
+  </tr>
+</table>
+
+上排来自双人联机，下排来自单人自由模式。按 **F5** 切换视角，按 **F8** 隐藏界面，再按 **F10** 拍一张自己的校园合影。
+
 ## 和朋友一起玩
 
 1. 每位玩家下载上方完整客户端并解压到独立文件夹。解压后约 1.59 GB，请保留所有子目录。
@@ -31,4 +51,15 @@
 
 如系统提示缺少 Visual C++ 运行库，请运行包内 Engine\Extras\Redist\en-us\vc_redist.x64.exe。更多按键和素材来源见包内《操作说明》《场景与声音》和《材质来源》。
 
-本仓库用于发布 Windows 客户端。请从 [Releases](https://github.com/zoranges/wujiaozhou-releases/releases/latest) 下载完整游戏包。GitHub 自动生成的 Source code 压缩包仅包含本仓库的说明文件。
+本仓库用于发布 Windows 客户端。请从 [Releases](https://github.com/zoranges/wujiaozhou-releases/releases/latest) 下载完整游戏包。GitHub 自动生成的 Source code 压缩包包含本仓库的说明和图片，不含游戏客户端。
+
+## 宣传概念图
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="media/v0.6.2/storm-bridge.jpg" alt="五角州宣传概念图，雨夜的桥灯在路面上倒映，闪电划过主楼" width="100%"><br><strong>雨夜过桥</strong></td>
+    <td width="50%" align="center"><img src="media/v0.6.2/tree-lined-road.jpg" alt="五角州宣传概念图，阳光穿过树冠，队员沿林荫道奔跑" width="100%"><br><strong>林荫突进</strong></td>
+  </tr>
+</table>
+
+以上两幅海报由 AI 生成。游戏中的场景、天气和角色外观请参考上方的实机画面。
