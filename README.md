@@ -2,9 +2,11 @@
 
 在常州大学西太湖校区的虚拟校园里，和朋友一起散步、看雨、合影。自由房间没有敌人、计分或时间限制，玩家之间不会造成伤害。
 
-**[下载 Windows x64 完整客户端 · v0.6.2 · 1.30 GB](https://github.com/zoranges/wujiaozhou-releases/releases/download/v0.6.2/Wujiaozhou-0.6.2-FreeRoam-Windows-x64.zip)**
+**[下载 Windows x64 完整客户端 · 开镜优化版 · 1.30 GB](https://github.com/zoranges/wujiaozhou-releases/releases/download/v0.6.2-aim/Wujiaozhou-0.6.2-Aim-FreeRoam-Windows-x64.zip)**
 
-[版本说明](https://github.com/zoranges/wujiaozhou-releases/releases/tag/v0.6.2) · [SHA-256 校验文件](https://github.com/zoranges/wujiaozhou-releases/releases/download/v0.6.2/SHA256SUMS.txt)
+[开镜更新说明](https://github.com/zoranges/wujiaozhou-releases/releases/tag/v0.6.2-aim) · [SHA-256 校验文件](https://github.com/zoranges/wujiaozhou-releases/releases/download/v0.6.2-aim/SHA256SUMS.txt) · [下载原版 v0.6.2](https://github.com/zoranges/wujiaozhou-releases/releases/tag/v0.6.2)
+
+**开镜灵敏度更新**　按 **F2** 分别设置常规视角、普通开镜和 M24。按住右键瞄准时，用 **− / =** 微调当前瞄具，松开后设置仍会保留。
 
 <p align="center">
   <img src="media/v0.6.2/south-plaza.jpg" alt="五角州宣传概念图，三名队员集结在夕阳下的弧形主楼前" width="100%"><br>
@@ -26,9 +28,32 @@
 
 上排来自双人联机，下排来自单人自由模式。按 **F5** 切换视角，按 **F8** 隐藏界面，再按 **F10** 拍一张自己的校园合影。
 
+## 调整开镜灵敏度
+
+在大厅或游戏中按 **F2**，拖动滑块即可调节。也可以按 **4 / 5 / 6** 选中一行，再按 **← / →** 微调。按住 **Shift** 一次调整 10 格，按 **Home** 恢复三项默认值。
+
+| 设置项 | 默认值 | 调节范围 | 每格变化 |
+| --- | ---: | ---: | ---: |
+| 常规视角 | 0.158 | 0.055–0.420 | 0.001 |
+| 普通开镜 | 58% | 10%–120% | 1 个百分点 |
+| M24 狙击镜 | 10.0% | 2.0%–50.0% | 0.1 个百分点 |
+
+百分比以常规视角为基准。鼠标移动相同距离时，普通开镜设为 58%，完全开镜后的转角就是常规视角的 58%。设置自动保存在本机。
+
+**实机调节示例**　先在设置页调整三项数值，再按住鼠标右键，用主键盘的减号键和等号键，或小键盘的减号键和加号键，直接调整当前瞄具。
+
+<img src="media/v0.6.2-aim/sensitivity.jpg" width="100%" alt="F2 游戏设置中的常规视角、普通开镜和 M24 三个灵敏度滑块">
+
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="media/v0.6.2-aim/rifle-ads.jpg" alt="普通开镜时微调到 56%，主楼前的红点瞄具" width="100%"><br><strong>普通开镜 · 56%</strong></td>
+    <td width="50%" align="center"><img src="media/v0.6.2-aim/m24-scope.jpg" alt="M24 瞄准镜十字线下方显示微调后的 10.2%" width="100%"><br><strong>M24 狙击镜 · 10.2%</strong></td>
+  </tr>
+</table>
+
 ## 和朋友一起玩
 
-1. 每位玩家下载上方完整客户端并解压到独立文件夹。解压后约 1.59 GB，请保留所有子目录。
+1. 下载上方完整客户端，解压到新文件夹，保留全部子目录。解压后约 1.59 GB。升级时请使用新文件夹里的联机启动器和游戏程序。
 2. 打开 **自由联机.cmd** 或 **WujiaozhouOnline.exe**。公网开房需要房主权限。房主点击「创建房间」和「生成房间码」，把邀请码私发给好友，再点击「进入校园并开放房间」。
 3. 等房主的大厅显示「房间已开放」，好友点击「加入房间」，粘贴邀请码，选择「加入并启动游戏」。游戏期间请保持大厅运行。房主离开后房间会关闭。
 
@@ -41,13 +66,15 @@
 | 按键 | 功能 |
 | --- | --- |
 | W A S D / Shift | 行走 / 奔跑 |
+| F2 | 设置画质和灵敏度 |
+| 右键瞄准时按 − / = | 调整当前瞄具的灵敏度 |
 | F5 | 切换第一、第三人称 |
 | F6 | 房主切换天气 |
 | F7 | 访客回到房主身边 |
 | Tab | 选择校园地标 |
 | F8 / F10 | 隐藏界面 / 截图 |
 
-房间最多容纳 35 人，含房主。开发测试版已通过同一台电脑上的公网中继双客户端、三客户端本地同场及访客重连测试，尚未完成 35 人并发测试。
+本次更新保留 0.6.2 联机协议，已在同一台电脑上验证更新版能加入原版的自由房。原版通过了公网中继双客户端、本地三客户端同场及访客重连测试。房间上限 35 人，含房主，尚未完成 35 人并发测试。
 
 如系统提示缺少 Visual C++ 运行库，请运行包内 Engine\Extras\Redist\en-us\vc_redist.x64.exe。更多按键和素材来源见包内《操作说明》《场景与声音》和《材质来源》。
 
